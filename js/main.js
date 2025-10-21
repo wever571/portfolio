@@ -1,3 +1,22 @@
+document.getEventListener("DOMContentLoaded", () => {
+ const skills = [ 
+  "Web Design",
+  "Font-End Development (HTML,CSS,JavaScript)",
+  "UI/UX Design",
+  "Reading Tech Blogs"
+  ];
+
+ const skillList = document.getElementById("skill-list");
+ skillList.innerHTML = '',
+
+  skills.forEach(skill => {
+  const li = document.createElement("li");
+  li.textContent = skill;
+  skillList.appendChild(li);
+ });
+});
+
+
 const githubUsername="wever571";
 
 fetch('https://api.github.com/users/$(githubwever571)/repos')
