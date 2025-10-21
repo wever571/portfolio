@@ -1,9 +1,8 @@
 {
-    "skills": [
-        "HTML, CSS, and JavaScript",
-        "Web Design and UX/UI",
-        "Problem Solving",
-        "Team Collaboration",
-        "Music an Creative Media"   
-    ]
+    "name": "Glory Mae Pearalta",
+    "title": "Web Development",
+    "description": " I am a passionate web developer who loves creating interactive and responsive websites",
+    "skills": ["HTML", "CSS", "JavaScript", "GitHuub"],
+    "hobbies": ["Music", "Dancng", "Traveling"]
 }
+       
